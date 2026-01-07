@@ -1,0 +1,338 @@
+{
+  "heading": "GSG4TH_Decoding And Inferring Passage",
+  "topics": [
+    {
+      "heading": "Decoding And Inferring Passage",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "What can you infer from the statement:<br> \"The ground was covered in snow, and Sarah wore her warmest jacket\"?"
+    ],
+    "options": [
+      { "text": "Sarah was feeling cold" },
+      { "text": "Sarah enjoys cold weather" },
+      { "text": "Sarah was in a hurry" },
+      { "text": "Sarah dislikes snow" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "\"The dog wagged its tail and ran toward the door when it saw its owner coming.\"<br> What inference can you make?"
+    ],
+    "options": [
+      { "text": "The dog dislikes its owner" },
+      { "text": "The dog is afraid of the owner" },
+      { "text": "The dog is excited to see its owner" },
+      { "text": "The dog wants to go outside" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "\"It was very quiet in the classroom. The students were sitting still at their desks.\"<br> What can you infer about the classroom?"
+    ],
+    "options": [
+      { "text": "The students were loud" },
+      { "text": "The students were listening carefully" },
+      { "text": "The students were excited" },
+      { "text": "The students were talking" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Based on the phrase \"His hands were shaking as he held the microphone,\" you can infer that the person feels:"
+    ],
+    "options": [
+      { "text": "Calm and confident" },
+      { "text": "Tired" },
+      { "text": "Happy" },
+      { "text": "Nervous or scared" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "If a character is always helping others but never asking for help, what could you infer about their personality?"
+    ],
+    "options": [
+      { "text": "They are selfish" },
+      { "text": "They are independent and caring" },
+      { "text": "They are rude" },
+      { "text": "They don’t like people" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Riya noticed that the classroom was unusually quiet when she entered. Her classmates were all staring at the floor, and the teacher was holding a stack of torn worksheets. <br><i>Question:</i>What most likely happened before Riya entered the classroom?"
+    ],
+    "options": [
+      { "text": "The class had just finished a fun game." },
+      { "text": "The students were preparing for a surprise party." },
+      { "text": "Something had gone wrong during the lesson." },
+      { "text": "The teacher was about to start a new topic." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Aman searched his bag three times but could not find his maths notebook. When the teacher asked for homework, his face turned red.<br><i>Question:</i> What is the main idea of the passage?"
+    ],
+    "options": [
+      { "text": "Aman enjoyed maths class." },
+      { "text": "Aman forgot his notebook and felt embarrassed." },
+      { "text": "Aman was praised by the teacher." },
+      { "text": "Aman finished his work early." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "The park was empty because dark clouds covered the sky. Soon, heavy rain began to pour.<br><i>Question:</i> Why was the park empty?"
+    ],
+    "options": [
+      { "text": "People were sleeping." },
+      { "text": "There was a festival." },
+      { "text": "Bad weather was about to begin." },
+      { "text": "The park was closed for repairs." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Meena practised her speech every night. On the day of the assembly, she spoke clearly and confidently.<br><i>Question:</i> What helped Meena speak confidently?"
+    ],
+    "options": [
+      { "text": "She copied others." },
+      { "text": "She practised regularly." },
+      { "text": "She was forced to speak." },
+      { "text": "She read from a book." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "The old bridge creaked loudly whenever a truck crossed it. People started taking longer routes to avoid it.<br><i>Question:</i> What can be understood about the bridge?"
+    ],
+    "options": [
+      { "text": "It was in poor condition." },
+      { "text": "It was safe for everyone." },
+      { "text": "It was new and strong." },
+      { "text": "It was painted recently." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "What can you infer about a character who is always late to school?"
+    ],
+    "options": [
+      { "text": "They are disorganised or have trouble managing time" },
+      { "text": "They love school" },
+      { "text": "They want to learn" },
+      { "text": "They are always on time" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "\"Lina's shoes were covered in mud, and she had a big smile on her face.\" What inference can you make?"
+    ],
+    "options": [
+      { "text": "Lina had been walking through a muddy field and enjoyed it" },
+      { "text": "Lina was upset about getting her shoes dirty" },
+      { "text": "Lina was walking on a clean path" },
+      { "text": "Lina didn’t like the mud" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "\"The students are sitting quietly with their notebooks open, waiting for the lesson to begin.\" You can infer that:"
+    ],
+    "options": [
+      { "text": "The students are angry" },
+      { "text": "The students are talking" },
+      { "text": "The students are bored" },
+      { "text": "The students are ready to learn" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "\"He couldn’t stop yawning during the meeting.\" What can you infer about how he feels?"
+    ],
+    "options": [
+      { "text": "He is interested" },
+      { "text": "He is tired" },
+      { "text": "He is happy" },
+      { "text": "He is excited" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "What can you infer from the sentence, \"The forest was filled with the sound of chirping birds and rustling leaves\"?"
+    ],
+    "options": [
+      { "text": "The forest was quiet" },
+      { "text": "The forest was calm" },
+      { "text": "The forest was lively and full of animals" },
+      { "text": "The forest was dangerous" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "The librarian spoke softly and pointed to the \"Silence Please\" sign. The children lowered their voices at once.<br><i>Question:</i> What is the main idea of the passage?"
+    ],
+    "options": [
+      { "text": "The library was closed." },
+      { "text": "The children were shouting." },
+      { "text": "The librarian reminded the children to be quiet." },
+      { "text": "The sign was broken." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "Arjun trained hard for months. He missed many parties but finally won the race.<br><i>Question:</i> What does this passage mainly show?"
+    ],
+    "options": [
+      { "text": "Winning is always easy." },
+      { "text": "Training leads to success." },
+      { "text": "Parties are boring." },
+      { "text": "Races are unfair." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "The classroom buzzed with excitement before the field trip. Bags were packed, and smiles were everywhere.<br><i>Question:</i> What does the word \"buzzed\" suggest here?"
+    ],
+    "options": [
+      { "text": "Full of energy and excitement" },
+      { "text": "Very quiet" },
+      { "text": "Completely empty" },
+      { "text": "Full of anger" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "Tina read the instructions twice before starting the experiment. She did not want to make any mistakes.<br><i>Question:</i> Why did Tina read the instructions twice?"
+    ],
+    "options": [
+      { "text": "She was bored." },
+      { "text": "She wanted to finish fast." },
+      { "text": "She wanted to avoid errors." },
+      { "text": "She could not read well." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "The author writes that sharing makes friendships stronger and reduces misunderstandings.<br><i>Question:</i> What is the author’s viewpoint about sharing?"
+    ],
+    "options": [
+      { "text": "It is harmful." },
+      { "text": "It is boring." },
+      { "text": "It improves relationships." },
+      { "text": "It wastes time." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 21,
+    "question": [
+      "If a character is always wearing the same clothes and never smiles, what might you infer about them?"
+    ],
+    "options": [
+      { "text": "They are happy" },
+      { "text": "They like to stand out" },
+      { "text": "They might be sad or lonely" },
+      { "text": "They are always late" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 22,
+    "question": [
+      "\"The ice cream melted in the hot sun.\" What can you infer about the weather?"
+    ],
+    "options": [
+      { "text": "It was cold" },
+      { "text": "It was windy" },
+      { "text": "It was warm or hot" },
+      { "text": "It was raining" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 23,
+    "question": [
+      "If a character always finishes their homework early and has plenty of time to play, what can you infer about their habits?"
+    ],
+    "options": [
+      { "text": "They procrastinate" },
+      { "text": "They manage their time well" },
+      { "text": "They do not like to study" },
+      { "text": "They are always distracted" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 24,
+    "question": [
+      "\"The teacher smiled as she looked at the completed project.\" What can you infer?"
+    ],
+    "options": [
+      { "text": "The project was bad" },
+      { "text": "The teacher was pleased with the project" },
+      { "text": "The teacher didn’t like the project" },
+      { "text": "The teacher was angry" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 25,
+    "question": [
+      "\"The clock struck midnight, and the castle was quiet.\" What can you infer about the setting?"
+    ],
+    "options": [
+      { "text": "It was daytime" },
+      { "text": "It was morning" },
+      { "text": "It was nighttime" },
+      { "text": "It was afternoon" }
+    ],
+    "answer": 2
+  }
+]
+
+
+
+    }
+  ]
+}
